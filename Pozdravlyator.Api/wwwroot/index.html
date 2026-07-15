@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поздравлятор — ближайшие дни рождения</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>🎉 Поздравлятор</h1>
+    <nav class="app-nav">
+      <a href="index.html" class="active">Ближайшие ДР</a>
+      <a href="all.html">Все дни рождения</a>
+      <a href="edit.html">Добавить запись</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <label for="daysSelect">Показывать в пределах:</label>
+      <select id="daysSelect">
+        <option value="7">7 дней</option>
+        <option value="14">14 дней</option>
+        <option value="30" selected>30 дней</option>
+        <option value="90">90 дней</option>
+        <option value="365">Весь год</option>
+      </select>
+    </div>
+
+    <div id="content">
+      <p class="empty-state">Загрузка…</p>
+    </div>
+  </main>
+
+  <footer class="app-footer">Поздравлятор · SPA на ASP.NET Core Web API</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

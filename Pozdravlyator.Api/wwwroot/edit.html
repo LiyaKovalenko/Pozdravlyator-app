@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Поздравлятор — добавить/редактировать запись</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>🎉 Поздравлятор</h1>
+    <nav class="app-nav">
+      <a href="index.html">Ближайшие ДР</a>
+      <a href="all.html">Все дни рождения</a>
+      <a href="edit.html" class="active">Добавить запись</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="section-title" id="formTitle">Добавить запись</h2>
+    <div id="errorContainer"></div>
+
+    <form class="person-form" id="personForm">
+      <label>
+        Полное имя *
+        <input type="text" id="fullName" name="fullName" required maxlength="200" />
+      </label>
+
+      <label>
+        Дата рождения *
+        <input type="date" id="birthDate" name="birthDate" required />
+      </label>
+
+      <label>
+        Группа (друзья / семья / коллеги…)
+        <input type="text" id="group" name="group" maxlength="100" />
+      </label>
+
+      <label>
+        Заметки
+        <textarea id="notes" name="notes" maxlength="1000" rows="3"></textarea>
+      </label>
+
+      <label>
+        Фотография
+        <img id="photoPreview" class="photo-preview" style="display:none" alt="Предпросмотр фото" />
+        <input type="file" id="photo" name="photo" accept="image/png,image/jpeg,image/gif,image/webp" />
+      </label>
+
+      <label id="removePhotoLabel" style="display:none; flex-direction: row; align-items: center; gap: 8px;">
+        <input type="checkbox" id="removePhoto" style="width:auto" />
+        Удалить текущее фото
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" class="primary" id="submitBtn">Сохранить</button>
+        <a href="all.html"><button type="button" class="secondary">Отмена</button></a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="app-footer">Поздравлятор · SPA на ASP.NET Core Web API</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/edit.js"></script>
+</body>
+</html>

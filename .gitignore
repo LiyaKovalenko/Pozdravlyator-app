@@ -1,0 +1,25 @@
+# Build output
+bin/
+obj/
+
+# IDE / editor files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# SQLite database (создаётся автоматически при первом запуске)
+*.db
+*.db-shm
+*.db-wal
+
+# Загруженные пользователем фотографии (сами файлы не храним в git, папку - храним)
+Pozdravlyator.Api/wwwroot/uploads/*
+!Pozdravlyator.Api/wwwroot/uploads/.gitkeep
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Локальные служебные файлы Claude Code (не относятся к проекту)
+.claude/
